@@ -1,0 +1,4 @@
+Date,Service,Metric,Threshold,CurrentValue,Status,PenaltyRisk
+2026-03-29,Payment Gateway,Uptime,99.9%,99.85%,Breaching,$50000.00
+2026-03-29,Customer Portal,Response Time,200ms,850ms,Critical,$15000.00
+2026-03-29,Inventory API,Error Rate,1.0%,0.8%,Warning,$0.00

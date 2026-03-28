@@ -1,0 +1,6 @@
+Date,Software,UserEmail,Cost,Status,Department
+2026-03-01,Salesforce,john.doe@company.com,$150.00,Active,Sales
+2026-03-01,Salesforce,jane.smith@company.com,$150.00,Active,Sales
+2026-03-10,Salesforce,billing@company.com,$12400.00,Unassigned,IT
+2026-03-15,Zoom,team@company.com,$50.00,Active,HR
+2026-03-20,Zoom,john.doe@company.com,$50.00,Active,Sales

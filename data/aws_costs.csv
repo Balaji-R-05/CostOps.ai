@@ -1,0 +1,6 @@
+Date,Service,InstanceId,Cost,Region,Status
+2026-03-01,EC2,i-01234abcd,$500.00,us-east-1,Active
+2026-03-01,RDS,db-09876xyz,$1200.00,us-east-1,Active
+2026-03-15,EC2,i-xxxyyyzzz,$8500.00,us-west-2,Orphaned
+2026-03-20,S3,bucket-prod,$150.00,us-east-1,Active
+2026-03-25,EC2,i-888999abc,$450.00,us-east-1,Active
